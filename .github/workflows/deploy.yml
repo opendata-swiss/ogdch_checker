@@ -5,9 +5,9 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             -   name: Checkout
-                uses: actions/checkout@v2
+                uses: actions/checkout@v7
             -   name: Deploy
-                uses: garygrossgarten/github-action-ssh@0.8.0
+                uses: garygrossgarten/github-action-ssh@0.9.0
                 with:
                     host: ${{ secrets.SSH_HOST_PRODUCTION }}
                     port: ${{ secrets.SSH_PORT_PRODUCTION }}
