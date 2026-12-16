@@ -1,6 +1,7 @@
 """
 Script to push Shacl checker report to Metadata-quality-dashboard
 """
+
 import os
 import shutil
 import subprocess
